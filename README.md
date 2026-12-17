@@ -33,7 +33,7 @@ Everything (track, car, sky, textures, UI, sounds) is generated from C# code, so
 
 
 
-## Split for presenting 
+## Split work 
 
 - **Jana Amr Ahmed, Car:** `CarController.cs`, `CarBuilder.cs`, `CameraRig.cs`
 - **Judy Kamal Elmawardy, Track and Environment:** `TrackBuilder.cs`, `TrackComponents.cs`, `ProceduralAssets.cs`, `SkyBuilder.cs`
